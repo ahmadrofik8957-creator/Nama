@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTRON | EV Project</title>
+    <style>
+        /* --- 1. PENGATURAN DASAR & WARNA TEMA (HIDUP & MODERN) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;/* Membuat efek scroll halus saat menu ditekan */
+        }
+
+        body {
+            background-color: #0b0f19; /* Latar belakang gelap futuristik */
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* --- 2. GAYA NAVIGASI / MENU ATAS --- */
+        header {
+            background-color: rgba(11, 20, 25, 0.9);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1f2937;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            color: #00FF87; /* Warna neon hijau */
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00FF87; /* Efek menyala saat disentuh */
+        }
+
+        /* PENGATURAN JARAK AGAR KONTEN TIDAK TERTUTUP MENU FIXED */
+        main {
+            margin-top: 60px;
+        }
+
+        /* --- 3. GAYA KOTAK UTAMA (SECTION) --- */
+        section {
+            padding: 80px 10%;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            text-transform: capitalize;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #00FF87;
+            text-transform: capitalize;
+        }
+
+        p {
+            color: #9ca3af;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        /* --- 4. GAYA TOMBOL (ANIMASI HIDUP) --- */
+        .btn-solusi {
+            background: transparent;
+            color: #00FF87;
+            border: 2px solid #00FF87;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: lowercase;
+            width: fit-content;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 255, 135, 0.1);
+        }
+
+        .btn-solusi:hover {
+            background: #00FF87;
+            color: #0b0f19;
+            box-shadow: 0 0 20px rgba(0, 255, 135, 0.4);
+            transform: translateY(-3px); /* Kotak sedikit naik ke atas */
+        }
+
+        /* --- 5. KOTAK KONTEN (TENTANG & PROJEK) --- */
+        .card-box {
+            background: #111827;
+            border: 1px solid #1f2937;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .card-box:hover {
+            border-color: #00FF87;
+            box-shadow: 0 0 15px rgba(0, 255, 135, 0.15);
+        }
+
+        /* --- 6. TOMBOL MEDIA SOSIAL / HUBUNGI --- */
+        .social-container {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-link {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 1px solid #374151;
+            border-radius: 5px;
+            color: #ffffff;
+            text-decoration: none;
+            transition: 0.3s;
+            background: rgba(255,255,255,0.02);
+        }
+
+        .social-link:hover {
+            border-color: #00FF87;
+            color: #00FF87;
+            background: rgba(0, 255, 135, 0.05);
+        }
+
+        /* --- 7. FOOTER PALING BAWAH --- */
+        footer {
+            background-color: #080c14;
+            padding: 30px 10%;
+            text-align: center;
+            border-top: 1px solid #1f2937;
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= 1. MENU NAVIGASI ================= -->
+    <header>
+        <div class="logo">AUTRON</div>
+        <nav>
+            <ul>
+                <!-- Atribut href="#id" berfungsi melompat ke bagian yang dituju -->
+                <li><a href="#beranda">BERANDA</a></li>
+                <li><a href="#tentang-aku">TENTANG</a></li>
+                <li><a href="#hubungi-saya">KONTACK</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= 2. KONTEN UTAMA ================= -->
+    <main>
+
+        <!-- BERANDA (HERO SECTION) -->
+        <section id="beranda">
+            <p style="color: #00FF87; margin-bottom: 5px; font-size: 0.9rem;">AUTRON untuk </p>
+            <h1>membangun masa<br> depan </h1>
+            <p>masalah Indonesia akan  ketertinggalan kemajuan teknologi dan pemerataan pembangunan infrastruktur kendaraan listrik</p>
+            <button class="btn-solusi">lihat solusi saya</button>
+        </section>
+
+        <!-- TENTANG AKU -->
+        <section id="tentang-aku">
+            <div class="card-box">
+                <h2>Tentang aku</h2>
+                <p style="margin-bottom: 0;">Ahmad Nurrofik, Mahasiswa POLITEKNIK CALTEX RIAU sebagai electrical engenering, web devolepment,artifial intelegent</p>
+            </div>
+        </section>
+
+        <!-- PROJEK SAYA -->
+        <section id="projek-saya">
+            <div class="card-box">
+                <h2>projek saya</h2>
+                <p style="margin-bottom: 0;"> Rangkaian Hardware dan Software arduino dan komunikasi dengan ioT</p>
+            </div>
+        </section>
+
+        <!-- HUBUNGI SAYA / MEDIA SOSIAL -->
+        <section id="hubungi-saya">
+            <h2>hubungi saya</h2>
+            <p>Silakan hubungi saya melalui media sosial di bawah ini:</p>
+            <div class="social-container">
+                <a href="https://www.linkedin.com/in/ahmad-nurrofik-b5484a3a2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-link">LinkedIn</a>
+                <a href="https://github.com/ahmadrofik8957-creator" target="_blank" class="social-link">GitHub</a>
+                <a href="https://www.instagram.com/ahmad__nurrofik?igsh=czAya3Q5Nzlpb3lo" target="_blank" class="social-link">Instagram</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= 3. FOOTER PALING BAWAH ================= -->
+    <footer>
+        <p>&copy; 2026 AUTRON.all right Reserved</p>
+        <p style="font-size: 0.8rem; margin-top: 5px;">Designed for the future</p>
+    </footer>
+
+</body>
+</html>
